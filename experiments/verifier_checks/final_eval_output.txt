@@ -1,0 +1,28 @@
+
+=== window: 47 test consultations
+  committed words_AUPRC 0.216  gaps_AUROC 0.831  gaps_AUPRC 0.181  gaps_wAP 0.333  crit_recall_top10_words 0.860  del_weight_caught_top10_gaps 0.560  del_crit_caught_top10_gaps 0.556
+  new       words_AUPRC 0.236  gaps_AUROC 0.846  gaps_AUPRC 0.178  gaps_wAP 0.344  crit_recall_top10_words 0.819  del_weight_caught_top10_gaps 0.589  del_crit_caught_top10_gaps 0.589
+  weighted errors left per consultation at [0, 15, 30, 60, 120] s
+    committed [133.78 102.45  94.44  82.67  67.07]
+    new       [133.78 101.25  92.69  80.64  66.49]
+    perfect   [133.78  45.98  25.97   9.16   0.71]
+    new-committed +0.00 [+0.00,+0.00]  -1.20 [-4.29,+1.85]  -1.75 [-5.14,+1.66]  -2.03 [-5.19,+1.08]  -0.57 [-3.17,+2.10]
+  critical errors left per consultation at [0, 15, 30, 60, 120] s
+    committed [6.74 4.34 3.98 3.43 2.7 ]
+    new       [6.74 4.15 3.83 3.28 2.77]
+    perfect   [6.74 0.19 0.   0.   0.  ]
+    new-committed +0.00 [+0.00,+0.00]  -0.19 [-0.49,+0.09]  -0.15 [-0.45,+0.15]  -0.15 [-0.38,+0.11]  +0.06 [-0.13,+0.26]
+
+=== turn: 47 test consultations
+  committed words_AUPRC 0.325  gaps_AUROC 0.851  gaps_AUPRC 0.213  gaps_wAP 0.325  crit_recall_top10_words 0.891  del_weight_caught_top10_gaps 0.634  del_crit_caught_top10_gaps 0.654
+  new       words_AUPRC 0.332  gaps_AUROC 0.862  gaps_AUPRC 0.204  gaps_wAP 0.369  crit_recall_top10_words 0.880  del_weight_caught_top10_gaps 0.662  del_crit_caught_top10_gaps 0.667
+  weighted errors left per consultation at [0, 15, 30, 60, 120] s
+    committed [141.94  96.86  82.6   70.09  53.26]
+    new       [141.94  97.03  82.55  67.89  51.14]
+    perfect   [141.94  48.22  26.11   8.34   0.57]
+    new-committed +0.00 [+0.00,+0.00]  +0.17 [-2.03,+2.49]  -0.05 [-2.26,+2.13]  -2.20 [-4.95,+0.37]  -2.11 [-4.99,+0.37]
+  critical errors left per consultation at [0, 15, 30, 60, 120] s
+    committed [7.38 3.74 3.02 2.62 2.09]
+    new       [7.38 3.68 2.98 2.51 2.02]
+    perfect   [7.38 0.21 0.   0.   0.  ]
+    new-committed +0.00 [+0.00,+0.00]  -0.06 [-0.26,+0.15]  -0.04 [-0.23,+0.15]  -0.11 [-0.32,+0.09]  -0.06 [-0.28,+0.13]
