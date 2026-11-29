@@ -12,4 +12,4 @@ for s in ("pm_window_test", "pm_turn_test", "eka_test"):
     out[s] = verifier.unit_tables("turbo-lora-mixed", "large-v3-turbo", w8, (s,))
 for k, (W, G, U) in out.items():
     print(k, W.unit_id.nunique(), len(W), len(G), round(time.time() - t), flush=True)
-pickle.dump(out, open("tables.pkl", "wb"))  # run from this folder: PYTHONPATH=. python build.py
+pickle.dump(out, open("tables.pkl", "wb"))  # run from this folder: PYTHONPATH=../../src:. python build.py

@@ -1,6 +1,6 @@
 # Two checks on the verifier (exploratory, after Amendment 7)
 
-Put this folder at `experiments/verifier_checks/` in the repo, activate the repo venv (plus `pip install pyarrow`), and run from inside it:
+Activate the repo venv and run from inside this folder:
 
     PYTHONPATH=../../src:. python build.py        # word/gap tables from the committed results (about 2 min, CPU)
     PYTHONPATH=../../src:. python cv.py           # extra features, out-of-fold token encodings
