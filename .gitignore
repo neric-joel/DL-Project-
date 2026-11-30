@@ -15,3 +15,7 @@ data/
 .DS_Store
 Thumbs.db
 *.log
+
+# verifier_checks caches (rebuilt by build.py and cv.py)
+experiments/verifier_checks/*.pkl
+__pycache__/

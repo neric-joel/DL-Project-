@@ -44,7 +44,10 @@ numbers, doses and negations separately.
 
 These came after the main study ([protocol, amendment 7](docs/PROTOCOL.md)) and are **exploratory**.
 Nothing was trained on the test recordings, but the final system was selected after comparing versions
-on the test results, so treat its numbers as slightly optimistic.
+on the test results, so treat its numbers as slightly optimistic. A later check measured by how much:
+the version planned before that comparison catches 81% instead of 86% of serious wrong words, and
+leaves 4.04 instead of 3.98 serious mistakes after 30 s
+([experiments/verifier_checks](experiments/verifier_checks/README.md)).
 
 - **A mistake spotter (the verifier).** Instead of whole transcripts, it flags single words that are
   probably wrong and places where words were probably dropped, so a person listens to short clips.
@@ -200,6 +203,7 @@ with `docker compose run --rm reproduce`.
 src/asrshift/            the pipeline: download, prepare, transcribe, score, evaluate, verifier
 app/                     the Second Listen app
 experiments/lora_pilot/  fine-tuning (exploratory)
+experiments/verifier_checks/  two later checks on the verifier (exploratory)
 results/                 all results, tables and figures
 docs/PROTOCOL.md         every analysis choice, written before the results, plus amendments
 docs/DATA.md             datasets and splits
