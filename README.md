@@ -133,6 +133,25 @@ Critical errors left per consultation after 30 s of listening (windows, estimate
 
 WER is words wrong per 100 reference words. "Critical" means numbers, doses and negations.
 
+**2b. The report's confidence intervals and figures** (about 3 minutes)
+
+```bash
+python experiments/paper/intervals.py   # writes results/tables/turbo-lora-mixed/paper_intervals.json
+python experiments/paper/figures.py     # writes results/figures/paper/ (Figures 1 and 2 of the report)
+```
+
+Expected output of `intervals.py` (95% intervals, 2,000 resamples of consultations, seed 598), among other lines:
+
+```
+WER small              pm_window_test  11.60 [10.66, 12.61]
+WER large-v3-turbo     pm_window_test   9.94 [ 9.03, 10.94]
+WER turbo-lora-mixed   pm_window_test   7.53 [ 6.94,  8.16]
+left pm_window_test  critical  30s start   5.15 final   3.98 diff  -1.17 [-1.81, -0.57]
+```
+
+The last line is the report's headline: critical errors left after 30 s fall from 5.1 to 4.0 per
+consultation, and the interval for the change excludes zero.
+
 **3. The original study (H1 to H4): its tables, figures and `results/SUMMARY.md`** (about 3 minutes)
 
 ```bash
@@ -204,6 +223,7 @@ src/asrshift/            the pipeline: download, prepare, transcribe, score, eva
 app/                     the Second Listen app
 experiments/lora_pilot/  fine-tuning (exploratory)
 experiments/verifier_checks/  two later checks on the verifier (exploratory)
+experiments/paper/       confidence intervals and figures for the final report
 results/                 all results, tables and figures
 docs/PROTOCOL.md         every analysis choice, written before the results, plus amendments
 docs/DATA.md             datasets and splits

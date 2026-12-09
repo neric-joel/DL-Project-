@@ -1,0 +1,133 @@
+{
+ "wer": {
+  "small": {
+   "pm_window_test": {
+    "wer": 11.6,
+    "lo": 10.66,
+    "hi": 12.61,
+    "groups": 47
+   },
+   "pm_turn_test": {
+    "wer": 11.4,
+    "lo": 10.49,
+    "hi": 12.32,
+    "groups": 47
+   },
+   "eka_test": {
+    "wer": 13.66,
+    "lo": 8.87,
+    "hi": 20.72,
+    "groups": 30
+   }
+  },
+  "large-v3-turbo": {
+   "pm_window_test": {
+    "wer": 9.94,
+    "lo": 9.03,
+    "hi": 10.94,
+    "groups": 47
+   },
+   "pm_turn_test": {
+    "wer": 8.94,
+    "lo": 8.26,
+    "hi": 9.67,
+    "groups": 47
+   },
+   "eka_test": {
+    "wer": 10.1,
+    "lo": 6.68,
+    "hi": 14.97,
+    "groups": 30
+   }
+  },
+  "turbo-lora-mixed": {
+   "pm_window_test": {
+    "wer": 7.53,
+    "lo": 6.94,
+    "hi": 8.16,
+    "groups": 47
+   },
+   "pm_turn_test": {
+    "wer": 6.85,
+    "lo": 6.32,
+    "hi": 7.39,
+    "groups": 47
+   },
+   "eka_test": {
+    "wer": 8.3,
+    "lo": 5.56,
+    "hi": 11.72,
+    "groups": 30
+   }
+  }
+ },
+ "errors_left": {
+  "pm_window_test": {
+   "weighted_at_30s": {
+    "start": 129.209,
+    "final": 94.438,
+    "diff": -34.77,
+    "lo": -44.432,
+    "hi": -26.357
+   },
+   "critical_at_30s": {
+    "start": 5.149,
+    "final": 3.979,
+    "diff": -1.17,
+    "lo": -1.809,
+    "hi": -0.574
+   },
+   "weighted_at_60s": {
+    "start": 113.966,
+    "final": 82.672,
+    "diff": -31.294,
+    "lo": -39.937,
+    "hi": -23.778
+   },
+   "critical_at_60s": {
+    "start": 4.745,
+    "final": 3.426,
+    "diff": -1.319,
+    "lo": -1.957,
+    "hi": -0.723
+   }
+  },
+  "pm_turn_test": {
+   "weighted_at_30s": {
+    "start": 122.911,
+    "final": 78.515,
+    "diff": -44.396,
+    "lo": -51.652,
+    "hi": -37.194
+   },
+   "critical_at_30s": {
+    "start": 4.532,
+    "final": 2.766,
+    "diff": -1.766,
+    "lo": -2.255,
+    "hi": -1.298
+   },
+   "weighted_at_60s": {
+    "start": 97.149,
+    "final": 65.238,
+    "diff": -31.911,
+    "lo": -38.923,
+    "hi": -25.114
+   },
+   "critical_at_60s": {
+    "start": 3.532,
+    "final": 2.404,
+    "diff": -1.128,
+    "lo": -1.618,
+    "hi": -0.66
+   }
+  }
+ },
+ "meta": {
+  "bootstrap": 2000,
+  "seed": 598,
+  "level": 0.95,
+  "start": "whisper-small + its verifier",
+  "final": "turbo-lora-mixed + pooled verifier"
+ }
+}
